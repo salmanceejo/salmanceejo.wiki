@@ -1,0 +1,1 @@
+1crore projects started new projects in [MBA for final year students](http://beprojectcentre.in/final-year-mba-projects-centers-chennai.html). In this centers robotics projects developed by high level trained developers.components and developing cost are very low in this 1 crore project centers.
