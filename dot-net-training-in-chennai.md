@@ -1,0 +1,1 @@
+DLK CDC institute provide [dot net training in chennai. Dotnet training in chennai](http://freeinternshipinchennai.co.in/dotnet-training-in-chennai.php) provide for all b.e, ece, m.e, cse. student can develop there skill in [dot net courses](http://freeinternshipinchennai.co.in/dotnet-training-in-chennai.php) certificate be provide with placement in Chennai.
