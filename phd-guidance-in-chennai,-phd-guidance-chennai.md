@@ -1,0 +1,1 @@
+1crore projects provides [phd](http://1croreprojects.com/phd-project-guidance-in-chennai.php) and research project [guidance in chennai](http://1croreprojects.com/phd-project-guidance-in-chennai.php). We supports all php scholars for implementation, journal publish and paper writing for all kind of projects.
